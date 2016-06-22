@@ -1,4 +1,4 @@
-[teste](https://moqups.com/#!/edit/marquescunha@gmail.com/vBzEpLPg)
+
 # Ferramentas Utilizadas:
 * Framework Web: web2py
 * Banco: sqlite3
@@ -30,4 +30,3 @@
 * tempo reciclagem
 * tempo real
 
-![](https://moqups.com/#!/edit/marquescunha@gmail.com/vBzEpLPg)
